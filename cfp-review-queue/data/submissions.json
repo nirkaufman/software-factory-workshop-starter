@@ -1,0 +1,457 @@
+[
+  {
+    "id": "sub-101",
+    "title": "Zero-downtime schema moves without the drama",
+    "speaker": "Ilana Fried",
+    "track": "Platform",
+    "round": "2026-spring",
+    "status": "accepted",
+    "receivedAt": "2026-01-14T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "m.haddad",
+      "t.vo",
+      "p.sorensen",
+      "a.nkemelu",
+      "j.brandt",
+      "s.okafor"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "m.haddad",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "t.vo",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      },
+      {
+        "reviewer": "p.sorensen",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-13T09:00:00.000Z"
+      },
+      {
+        "reviewer": "a.nkemelu",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-14T09:00:00.000Z"
+      },
+      {
+        "reviewer": "j.brandt",
+        "value": 2,
+        "note": "",
+        "submittedAt": "2026-02-15T09:00:00.000Z"
+      },
+      {
+        "reviewer": "s.okafor",
+        "value": 2,
+        "note": "",
+        "submittedAt": "2026-02-16T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-102",
+    "title": "The pull request is not the unit of work",
+    "speaker": "Dov Ketter",
+    "track": "Craft",
+    "round": "2026-spring",
+    "status": "accepted",
+    "receivedAt": "2026-01-15T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "m.haddad",
+      "t.vo",
+      "j.brandt"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "m.haddad",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "t.vo",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      },
+      {
+        "reviewer": "j.brandt",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-13T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-103",
+    "title": "Reading flame graphs when you are not a performance person",
+    "speaker": "Noa Barkai",
+    "track": "Craft",
+    "round": "2026-spring",
+    "status": "deferred",
+    "receivedAt": "2026-01-17T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "t.vo",
+      "s.okafor"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 3,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "t.vo",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "s.okafor",
+        "value": 3,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-104",
+    "title": "We deleted our staging environment",
+    "speaker": "Marcus Lind",
+    "track": "Platform",
+    "round": "2026-spring",
+    "status": "accepted",
+    "receivedAt": "2026-01-18T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "p.sorensen",
+      "a.nkemelu",
+      "j.brandt"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "p.sorensen",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "a.nkemelu",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      },
+      {
+        "reviewer": "j.brandt",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-13T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-105",
+    "title": "What our incident reviews stopped telling us",
+    "speaker": "Priya Raman",
+    "track": "Signals",
+    "round": "2026-spring",
+    "status": "deferred",
+    "receivedAt": "2026-01-19T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "m.haddad",
+      "s.okafor"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 3,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "m.haddad",
+        "value": 3,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "s.okafor",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-106",
+    "title": "Budgets as a design constraint",
+    "speaker": "Tomas Weil",
+    "track": "Signals",
+    "round": "2026-spring",
+    "status": "rejected",
+    "receivedAt": "2026-01-21T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "t.vo",
+      "j.brandt"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 2,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "t.vo",
+        "value": 2,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "j.brandt",
+        "value": 3,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-107",
+    "title": "Typed errors, three years on",
+    "speaker": "Hanna Oyelaran",
+    "track": "Craft",
+    "round": "2026-spring",
+    "status": "parked",
+    "receivedAt": "2026-01-22T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "m.haddad",
+      "p.sorensen",
+      "a.nkemelu"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "m.haddad",
+        "value": 2,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "p.sorensen",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      },
+      {
+        "reviewer": "a.nkemelu",
+        "value": 2,
+        "note": "",
+        "submittedAt": "2026-02-13T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-108",
+    "title": "The migration nobody scheduled",
+    "speaker": "Eli Dorsey",
+    "track": "Platform",
+    "round": "2026-spring",
+    "status": "deferred",
+    "receivedAt": "2026-01-24T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "t.vo",
+      "s.okafor",
+      "j.brandt"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 3,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "t.vo",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "s.okafor",
+        "value": 3,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      },
+      {
+        "reviewer": "j.brandt",
+        "value": 3,
+        "note": "",
+        "submittedAt": "2026-02-13T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-109",
+    "title": "Dashboards people actually open",
+    "speaker": "Yara Mansour",
+    "track": "Signals",
+    "round": "2026-spring",
+    "status": "accepted",
+    "receivedAt": "2026-01-26T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "m.haddad",
+      "a.nkemelu"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "m.haddad",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "a.nkemelu",
+        "value": 5,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-110",
+    "title": "Feature flags we never removed",
+    "speaker": "Casper Vogt",
+    "track": "Platform",
+    "round": "2026-spring",
+    "status": "rejected",
+    "receivedAt": "2026-01-28T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "p.sorensen",
+      "t.vo"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 2,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      },
+      {
+        "reviewer": "p.sorensen",
+        "value": 1,
+        "note": "",
+        "submittedAt": "2026-02-11T09:00:00.000Z"
+      },
+      {
+        "reviewer": "t.vo",
+        "value": 2,
+        "note": "",
+        "submittedAt": "2026-02-12T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-111",
+    "title": "Pairing with people who hate pairing",
+    "speaker": "Mira Solberg",
+    "track": "Craft",
+    "round": "2026-spring",
+    "status": "pending",
+    "receivedAt": "2026-01-30T09:00:00.000Z",
+    "assignedReviewers": [
+      "r.okonjo",
+      "j.brandt"
+    ],
+    "scores": [
+      {
+        "reviewer": "r.okonjo",
+        "value": 4,
+        "note": "",
+        "submittedAt": "2026-02-10T09:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "sub-112",
+    "title": "Our queue depth lied to us for a year",
+    "speaker": "Felix Adeyemi",
+    "track": "Signals",
+    "round": "2026-spring",
+    "status": "pending",
+    "receivedAt": "2026-02-02T09:00:00.000Z",
+    "assignedReviewers": [
+      "m.haddad",
+      "t.vo"
+    ],
+    "scores": []
+  },
+  {
+    "id": "sub-113",
+    "title": "Naming things, empirically",
+    "speaker": "Lotte Vermeer",
+    "track": "Craft",
+    "round": "2026-spring",
+    "status": "pending",
+    "receivedAt": "2026-02-04T09:00:00.000Z",
+    "assignedReviewers": [
+      "s.okafor"
+    ],
+    "scores": []
+  },
+  {
+    "id": "sub-114",
+    "title": "Running a platform team of two",
+    "speaker": "Amir Shadid",
+    "track": "Platform",
+    "round": "2026-spring",
+    "status": "pending",
+    "receivedAt": "2026-02-06T09:00:00.000Z",
+    "assignedReviewers": [],
+    "scores": []
+  }
+]

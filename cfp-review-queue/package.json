@@ -1,0 +1,13 @@
+{
+  "name": "cfp-review-queue",
+  "version": "0.4.2",
+  "private": true,
+  "description": "Review queue for conference submissions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
